@@ -4,7 +4,7 @@
 {% block title %}{{ settings.company_name }} — Главная{% endblock %}
 
 {% block content %}
-<section class="hero py-5">
+<section class="hero py-5" style="background-color: {{ site_settings.navbar_color|default:'#0d6efd' }} !important;">
     <div class="container py-4">
         <div class="row align-items-center">
             <div class="col-lg-7">

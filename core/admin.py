@@ -8,6 +8,7 @@ class SiteSettingsAdmin(admin.ModelAdmin):
     fieldsets = (
         ("Основное", {"fields": ("company_name", "phone", "email", "address", "work_hours", "map_embed_url")}),
         ("Тексты", {"fields": ("about_short", "about_history", "mission")}),
+        ("Внешний вид", {"fields": ("background_color", "navbar_color")}),
     )
 
     def has_add_permission(self, request):

@@ -1,4 +1,5 @@
 from django.db import models
+from colorfield.fields import ColorField
 
 
 class SiteSettings(models.Model):
@@ -13,6 +14,15 @@ class SiteSettings(models.Model):
     about_history = models.TextField("История компании", blank=True)
     mission = models.TextField("Миссия и ценности", blank=True)
     work_hours = models.CharField("Часы работы", max_length=255, blank=True)
+
+    background_color = ColorField(
+        "Цвет фона сайта",
+        default="#ffffff",
+    )
+    navbar_color = ColorField(
+        "Цвет навбара",
+        default="#0d6efd",
+    )
 
     class Meta:
         verbose_name = "Настройки сайта"
